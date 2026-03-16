@@ -6,3 +6,5 @@ let consumoBase = pessoas * consumoDiario;
 let diasRestantes = oxigenio / consumoBase;
 
 alert(`Relatório de Marte:Restam ${diasRestantes.toFixed(0)} dias de oxigenio!`);
+
+alert("oi");
